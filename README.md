@@ -1,53 +1,105 @@
-![ng-fokus](thumbnail.png)
-
+<p align="center">
+  <img src="./thumbnail.png" alt="Freelando" width="100%">
+</p>
 
 # Freelando
 
-O Freelando é um aplicativo desenvolvido com Angular 19 que permite a criação e gerenciamento de cadastros utilizando Reactive Forms. Com ele, tanto clientes quanto freelancers podem se conectar de maneira eficiente, garantindo uma experiência intuitiva e organizada no preenchimento de formulários interativos.
+> **Academic Project | Angular Reactive Forms**
 
-O projeto visa demonstrar as melhores práticas no uso do Reactive Forms, fornecendo validações, usabilidade aprimorada e um fluxo estruturado para o usuário.
+Freelando is an academic project developed with **Angular** to simulate the registration flow of a freelance marketplace.
 
-## 🔨 Funcionalidades do projeto
+The main goal of the project is to practice the implementation of **Reactive Forms**, form validation, reactive programming with **RxJS** and the organization of Angular applications using modern development practices.
 
-- Cadastro dinâmico e validado com Reactive Forms
-- Seção interativa para selecionar área de atuação e nível de experiência
-- Campos dinâmicos que garantem preenchimento correto
-- Suporte a navegação entre etapas do formulário
+---
 
-## ✔️ Tecnologias utilizadas
+# 📖 About
 
-As principais tecnologias utilizadas no projeto incluem:
+The application allows users to register as freelancers through a dynamic multi-step form with validations and conditional fields.
 
-- `Angular 19`: framework para desenvolvimento de aplicações web
-- `Reactive Forms`: para gerenciamento avançado de formulários
-- `RxJS`: para programação reativa
-- `TypeScript`: linguagem utilizada para desenvolvimento
+This project was created as part of my studies in Front-end development and software engineering, focusing on building maintainable forms and improving user experience.
 
-## 📁 Acesso ao projeto
+---
 
-Você pode [acessar o código fonte no GitHub](https://github.com/Charlinho/freelando-reactive-form).
+# ✨ Features
 
-## 🛠️ Como rodar o projeto
+- Multi-step registration flow
+- Dynamic Reactive Forms
+- Custom form validations
+- Conditional fields
+- Responsive interface
+- Reactive programming with RxJS
 
-1. Clone o repositório do projeto:
-   ```bash
-   git clone https://github.com/Charlinho/freelando-reactive-form.git
-   ```
-2. Navegue até o diretório do projeto:
-   ```bash
-   cd freelando-reactive-form
-   ```
-3. Instale as dependências:
-   ```bash
-   npm install
-   ```
-4. Execute o projeto:
-   ```bash
-   ng serve
-   ```
-5. Abra o navegador e acesse `http://localhost:4200/` para visualizar a aplicação em execução.
+---
 
-## 📚 Mais informações
+# 🛠 Tech Stack
 
-Para mais detalhes sobre o projeto e suas funcionalidades, visite o [repositório no GitHub](https://github.com/Charlinho/freelando-reactive-form).
+### Front-end
 
+- Angular 19
+- TypeScript
+- HTML5
+- SCSS
+
+### Angular
+
+- Reactive Forms
+- RxJS
+- Standalone Components
+
+---
+
+# 🎓 What I Practiced
+
+- Reactive Forms architecture
+- Form validation strategies
+- Component communication
+- Code organization
+- Responsive interface development
+- Reactive programming concepts
+
+---
+
+# 📸 Preview
+
+> Screenshots will be added soon.
+
+---
+
+# 🚀 Running the Project
+
+Clone the repository
+
+```bash
+git clone https://github.com/Samarquesan/Freelando-reactive-form.git
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Start the application
+
+```bash
+ng serve
+```
+
+Access
+
+```
+http://localhost:4200
+```
+
+---
+
+# 👨‍💻 Author
+
+**Samuel Marques**
+
+Front-end Developer
+
+Angular • React • TypeScript
+
+- LinkedIn: https://linkedin.com/in/samuel-marques-1842751a3
+- GitHub: https://github.com/Samarquesan
